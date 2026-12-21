@@ -1,0 +1,5 @@
+product_id,product_name,min_amount_usd,max_amount_usd,min_term_months,max_term_months
+1,Group,200,1500,6,12
+2,Individual,500,15000,12,36
+3,Agriculture,300,6000,6,12
+4,SME,5000,50000,24,48
